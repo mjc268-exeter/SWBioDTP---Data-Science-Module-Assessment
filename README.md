@@ -1,5 +1,5 @@
 #---------------------------------------------------------------------
-README for 'Classifying Frog Species using Vocal Characteristics'
+README for 'Classifying Frog Species using Vocal Characteristics' - SWBioDTP Data Science Project
 
 
 This folder contains:
